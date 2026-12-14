@@ -160,7 +160,7 @@ server <- function(input, output, session) {
   output$AllCitiesPlot <- renderPlotly({
     
     plot_width <- session$clientData$output_AllCitiesPlot_width
-    is_narrow <- !is.null(plot_width) && plot_width < 600
+    is_narrow <- !is.null(plot_width) && plot_width < 800
     
     df_hot_days <- df_temp %>%
       filter(!is.na(max_temp)) %>%
@@ -213,7 +213,7 @@ server <- function(input, output, session) {
         panel.grid.minor = element_blank(),
         panel.spacing.y = unit(1, "lines"),
         legend.position = if (is_narrow) "bottom" else "right",
-        legend.title = element_text(size = if (is_narrow) 8 else 12),
+        legend.title = element_text(size = if (is_narrow) 8 else 10),
         legend.text = element_text(size = if (is_narrow) 8 else 10),
         axis.title = element_text(size = if (is_narrow) 8 else 14),
         axis.text = element_text(size = if (is_narrow) 8 else 12),
@@ -680,7 +680,7 @@ server <- function(input, output, session) {
         legend.direction = "horizontal",
         legend.location = "plot",
         legend.justification = "left",
-        plot.margin = margin(t = 5, r = 10, b = 5, l = 0),
+        plot.margin = margin(t = 5, r = 30, b = 5, l = 0),
         legend.title = element_text(size = if (is_narrow) 8 else 16),
         legend.text = element_text(size = if (is_narrow) 8 else 14)
       ) 

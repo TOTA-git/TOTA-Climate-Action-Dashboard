@@ -122,6 +122,18 @@ ui <- dashboardPage(
 
 #OVERVIEW TAB-----------------------------------------------------------------------------------------------------
   dashboardBody(
+    
+    tags$style(HTML("
+          @media (min-width: 601px) and (max-width: 1100px) {
+            .tablet .col-sm-4 {
+              width: 100% !important;
+              max-width: 100% !important;}
+ 
+            .tablet .col-sm-3 {
+              width: 100% !important;
+              max-width: 100% !important;}
+          }")),
+    
     use_theme(TOTA_theme),
     
     tabItems(
@@ -297,10 +309,13 @@ ui <- dashboardPage(
               )
             )
           ),
-        
-          valueBoxOutput("DaysOver30", width = 4),
-          valueBoxOutput("YoYDaysOver30", width = 4),
-          valueBoxOutput("ChangeSince2013", width = 4),
+          
+          div(
+            class = "tablet",
+            valueBoxOutput("DaysOver30", width = 4),
+            valueBoxOutput("YoYDaysOver30", width = 4),
+            valueBoxOutput("ChangeSince2013", width = 4)
+          ),
           
           uiOutput("MonthlyTempPlotBox"),
           
@@ -392,11 +407,14 @@ ui <- dashboardPage(
             value = "Data is updated every April by BC Wildfire Service."
           ),
           
-          valueBoxOutput("NumberFires", width = 3), 
-          valueBoxOutput("TotalHectares", width = 3),
-          valueBoxOutput("LargestFire", width =3),
-          valueBoxOutput("FiresOfNote", width = 3),
-          
+          div(
+            class = "tablet",
+            valueBoxOutput("NumberFires", width = 3), 
+            valueBoxOutput("TotalHectares", width = 3),
+            valueBoxOutput("LargestFire", width =3),
+            valueBoxOutput("FiresOfNote", width = 3)
+          ),
+
           uiOutput("fireMapPlotBox"),
           uiOutput("MonthlyFirePlotBox"),
           
@@ -435,10 +453,13 @@ ui <- dashboardPage(
             style = "font-size: 18px;"
           ),
           
-          valueBoxOutput("CurrentHighest", width =4),
-          valueBoxOutput("Level3", width = 4),
-          valueBoxOutput("HighestLevel", width = 4),
-          
+          div(
+            class = "tablet",
+            valueBoxOutput("CurrentHighest", width =4),
+            valueBoxOutput("Level3", width = 4),
+            valueBoxOutput("HighestLevel", width = 4)
+          ),
+
           infoBox(
             title = "Data Freshness",
             width = 12,
