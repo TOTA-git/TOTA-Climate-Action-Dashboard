@@ -1,5 +1,5 @@
 dataset,timestamp,status,n_rows,message
-drought,2026-12-16 23:37:24,success,7,NA
-drought_hist,2026-12-16 23:37:25,success,161,NA
-wildfire,2026-12-16 23:37:46,success,819,NA
-temperature,2026-12-16 23:38:01,success,20388,NA
+drought,2026-12-17 21:32:38,success,7,NA
+drought_hist,2026-12-17 21:32:39,success,161,NA
+wildfire,2026-12-17 21:32:40,failure,NA,cannot open URL 'https://coms.api.gov.bc.ca/api/v1/object/798a93b0-7b87-4733-925e-9d3a47a948bc?download=proxy'
+temperature,2026-12-17 21:32:51,success,20392,NA
