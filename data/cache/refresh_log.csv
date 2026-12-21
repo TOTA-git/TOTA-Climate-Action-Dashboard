@@ -1,5 +1,5 @@
 dataset,timestamp,status,n_rows,message
-drought,2026-12-20 20:48:15,success,7,NA
-drought_hist,2026-12-20 20:48:16,success,161,NA
-wildfire,2026-12-20 20:48:28,success,819,NA
-temperature,2026-12-20 20:48:37,success,20404,NA
+drought,2026-12-21 23:50:38,success,7,NA
+drought_hist,2026-12-21 23:50:39,success,161,NA
+wildfire,2026-12-21 23:51:00,success,819,NA
+temperature,2026-12-21 23:51:15,success,20408,NA
